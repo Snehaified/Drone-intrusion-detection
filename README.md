@@ -31,7 +31,7 @@ This project explicitly targets that **3-class discrimination problem** (drone /
 
 ## Results
 
-<img width="2924" height="1504" alt="image" src="https://github.com/user-attachments/assets/1f5b3a26-04cb-4d52-9a2a-a29228a3a571" />
+<img width="2278" height="1358" alt="image" src="https://github.com/user-attachments/assets/5646a0ae-87cf-41ef-91d5-ee6ad071d4d9" />
 
 
 Trained on the [Roboflow drone-bird dataset](https://universe.roboflow.com/harish-njric/drone-yolo-2) — 7,800+ images, YOLOv8s, A100 GPU, 82 epochs.
