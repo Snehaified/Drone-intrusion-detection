@@ -121,7 +121,6 @@ cd src && streamlit run dashboard.py
 |---|---|---|
 | [Roboflow drone-yolo-2](https://universe.roboflow.com/harish-njric/drone-yolo-2) | Detection training | Free, instant |
 | [Anti-UAV410](https://github.com/HwangBo94/Anti-UAV410) | Tracking benchmark (thermal IR) | Google Drive (code: a410) |
-| [Drone-vs-Bird Challenge](https://github.com/wosdetc/challenge) | Prestige validation | Email approval required |
 
 ---
 
