@@ -31,6 +31,9 @@ This project explicitly targets that **3-class discrimination problem** (drone /
 
 ## Results
 
+<img width="2924" height="1504" alt="image" src="https://github.com/user-attachments/assets/1f5b3a26-04cb-4d52-9a2a-a29228a3a571" />
+
+
 Trained on the [Roboflow drone-bird dataset](https://universe.roboflow.com/harish-njric/drone-yolo-2) — 7,800+ images, YOLOv8s, A100 GPU, 82 epochs.
 
 | Metric | All | Drone | Bird |
@@ -75,8 +78,8 @@ drone-intrusion-detection/
 ## Setup
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/drone-intrusion-detection
-cd drone-intrusion-detection
+git clone https://github.com/Snehaified/Drone-intrusion-detection.git
+cd Drone-intrusion-detection
 pip install -r requirements.txt
 ```
 
