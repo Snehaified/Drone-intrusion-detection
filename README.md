@@ -12,7 +12,7 @@ Video Feed → YOLO Detection → ByteTrack → Kalman Trajectory → Zone Risk 
 
 Counter-drone systems fail most often not because they miss drones — but because they confuse drones with **birds**. Small, fast-moving objects at distance look nearly identical. This causes constant false alarms, which erodes trust in the system (see: [2018 Gatwick Airport incident](https://en.wikipedia.org/wiki/Gatwick_Airport_drone_incident)).
 
-This project explicitly targets that **3-class discrimination problem** (drone / bird / aircraft) rather than treating detection as solved, and builds a full intrusion risk pipeline on top of it.
+This project explicitly targets that **2-class discrimination problem** (drone / bird ) rather than treating detection as solved, and builds a full intrusion risk pipeline on top of it.
 
 ---
 
